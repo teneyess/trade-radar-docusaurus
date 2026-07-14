@@ -22,14 +22,14 @@ title: "График"
 Поле периода раскрывает список, сгруппированный по единицам измерения: «Минуты» (1, 5, 10, 15, 30, 45 минут), «Часы» (1 час, 4 часа) и «Дни» (1 день, 7 дней, 1 месяц, 3 месяца и другие).
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/chart-period-select.jpg" alt="Выбор периода (таймфрейма)" />
+  <img src="/img/tr/chart-period-select.jpg" alt="Выбор периода (таймфрейма)" />
   <figcaption>Выбор периода (таймфрейма)</figcaption>
 </figure>
 
 Значок типа графика предлагает девять вариантов: «Бары», «Японские свечи» (по умолчанию), «Пустые свечи», «Столбцы», «Линия», «Область», «Базовая линия», «Мин-Макс» и «Хейкен Аши».
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/chart-type-select.jpg" alt="Выбор типа графика" />
+  <img src="/img/tr/chart-type-select.jpg" alt="Выбор типа графика" />
   <figcaption>Выбор типа графика</figcaption>
 </figure>
 
@@ -58,11 +58,11 @@ title: "График"
 
 <div class="tr-figure-row">
   <figure class="tr-figure">
-    <img src="/trade-radar-docusaurus/img/tr/chart-settings-instrument.jpg" alt="Окно «Настройки графика»: вкладка «Инструмент»" />
+    <img src="/img/tr/chart-settings-instrument.jpg" alt="Окно «Настройки графика»: вкладка «Инструмент»" />
     <figcaption>Вкладка «Инструмент»</figcaption>
   </figure>
   <figure class="tr-figure">
-    <img src="/trade-radar-docusaurus/img/tr/chart-settings-scales.jpg" alt="Окно «Настройки графика»: вкладка «Шкалы»" />
+    <img src="/img/tr/chart-settings-scales.jpg" alt="Окно «Настройки графика»: вкладка «Шкалы»" />
     <figcaption>Вкладка «Шкалы»</figcaption>
   </figure>
 </div>
@@ -72,14 +72,14 @@ title: "График"
 Переключатель в верхней части виджета («TradingView Charts» / «MOEX Charts») меняет движок построения графика на альтернативный. В этом режиме доступны панель периодов, список индикаторов («Объём», «SMA», «EMA», «MACD») и пункт «Настройки». Слева от графика — вертикальная панель инструментов рисования: перекрестие, линия, прямоугольная область, текст, флажок, произвольное рисование и инструмент измерения.
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/chart-moex-charts.jpg" alt="Переключение на MOEX Charts и панель инструментов рисования" />
+  <img src="/img/tr/chart-moex-charts.jpg" alt="Переключение на MOEX Charts и панель инструментов рисования" />
   <figcaption>Переключение на MOEX Charts и панель инструментов рисования</figcaption>
 </figure>
 
 Инструмент измерения при выделении диапазона показывает изменение цены в абсолютном и процентном выражении, количество баров в диапазоне и объём торгов.
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/chart-measure-tool.jpg" alt="Инструмент измерения" />
+  <img src="/img/tr/chart-measure-tool.jpg" alt="Инструмент измерения" />
   <figcaption>Инструмент измерения диапазона</figcaption>
 </figure>
 
@@ -93,11 +93,11 @@ title: "График"
 
 <div class="tr-figure-row">
   <figure class="tr-figure">
-    <img src="/trade-radar-docusaurus/img/tr/chart-compare-search.jpg" alt="Окно «Поиск инструментов» для сравнения" />
+    <img src="/img/tr/chart-compare-search.jpg" alt="Окно «Поиск инструментов» для сравнения" />
     <figcaption>Окно «Поиск инструментов» для сравнения</figcaption>
   </figure>
   <figure class="tr-figure">
-    <img src="/trade-radar-docusaurus/img/tr/chart-compare-result.jpg" alt="Результат сравнения двух инструментов" />
+    <img src="/img/tr/chart-compare-result.jpg" alt="Результат сравнения двух инструментов" />
     <figcaption>Результат сравнения двух инструментов</figcaption>
   </figure>
 </div>

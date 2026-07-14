@@ -32,11 +32,11 @@ title: "Виджет «Инструменты»"
 
 <div class="tr-figure-row">
   <figure class="tr-figure">
-    <img src="/trade-radar-docusaurus/img/tr/instruments-search-empty.jpg" alt="Окно «Поиск инструментов» в исходном состоянии" />
+    <img src="/img/tr/instruments-search-empty.jpg" alt="Окно «Поиск инструментов» в исходном состоянии" />
     <figcaption>Окно «Поиск инструментов» в исходном состоянии</figcaption>
   </figure>
   <figure class="tr-figure">
-    <img src="/trade-radar-docusaurus/img/tr/instruments-search-results.jpg" alt="Результаты поиска по текстовому запросу" />
+    <img src="/img/tr/instruments-search-results.jpg" alt="Результаты поиска по текстовому запросу" />
     <figcaption>Результаты поиска по текстовому запросу</figcaption>
   </figure>
 </div>
@@ -44,7 +44,7 @@ title: "Виджет «Инструменты»"
 Выбранные инструменты добавляются в таблицу виджета с автоматически обновляемыми данными. Добавление подтверждается всплывающим уведомлением «Инструменты добавлены».
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/instruments-table.jpg" alt="Таблица виджета после добавления инструментов" />
+  <img src="/img/tr/instruments-table.jpg" alt="Таблица виджета после добавления инструментов" />
   <figcaption>Таблица виджета после добавления инструментов: бид, аск, последняя цена, закрытие, время</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ title: "Виджет «Инструменты»"
 </div>
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/instruments-column-menu.jpg" alt="Меню управления столбцом таблицы" />
+  <img src="/img/tr/instruments-column-menu.jpg" alt="Меню управления столбцом таблицы" />
   <figcaption>Меню управления столбцом таблицы</figcaption>
 </figure>
 
@@ -93,7 +93,7 @@ title: "Виджет «Инструменты»"
 | Закрыть виджет | Убирает виджет с рабочего стола |
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/instruments-widget-menu.jpg" alt="Меню виджета и окно переименования списка" />
+  <img src="/img/tr/instruments-widget-menu.jpg" alt="Меню виджета и окно переименования списка" />
   <figcaption>Меню виджета и окно переименования списка</figcaption>
 </figure>
 

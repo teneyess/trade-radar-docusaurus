@@ -19,7 +19,7 @@ title: "Контакты"
 Нажмите «+ Виджет», в каталоге выберите категорию «Сообщество» и карточку «Контакты».
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/contacts-catalog.jpg" alt="Каталог: категория «Сообщество»" />
+  <img src="/img/tr/contacts-catalog.jpg" alt="Каталог: категория «Сообщество»" />
   <figcaption>Каталог: категория «Сообщество»</figcaption>
 </figure>
 
@@ -30,7 +30,7 @@ title: "Контакты"
 Список отображается в виде таблицы со столбцами «Ф.И.О.», «Email» и «Фирма». Переключатель **«Только трейдеры»** оставляет в списке только пользователей с ролью трейдера. Индикатор слева от имени показывает сетевой статус контакта.
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/contacts-users-tab.jpg" alt="Вкладка «Пользователи»" />
+  <img src="/img/tr/contacts-users-tab.jpg" alt="Вкладка «Пользователи»" />
   <figcaption>Вкладка «Пользователи»</figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ title: "Контакты"
 Отображается список организаций (столбец «Наименование»). Стрелка рядом с названием столбца позволяет отсортировать список.
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/contacts-orgs-tab.jpg" alt="Вкладка «Организации»" />
+  <img src="/img/tr/contacts-orgs-tab.jpg" alt="Вкладка «Организации»" />
   <figcaption>Вкладка «Организации»</figcaption>
 </figure>
 
@@ -48,7 +48,7 @@ title: "Контакты"
 Щелчок по строке открывает карточку контакта: имя и организация, кнопки **«Написать сообщение»** (открывает диалог в виджете «Чат») и **«Создать ордер СПФИ»**, а также вкладки «Контакты» (корпоративная почта и другие способы связи) и «Био».
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/contacts-card.jpg" alt="Карточка контакта" />
+  <img src="/img/tr/contacts-card.jpg" alt="Карточка контакта" />
   <figcaption>Карточка контакта</figcaption>
 </figure>
 

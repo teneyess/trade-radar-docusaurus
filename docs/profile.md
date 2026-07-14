@@ -40,7 +40,7 @@ title: "Профиль пользователя"
 Отдельный блок **«Видимость профиля»** определяет, кто видит пользователя в терминале, кто может писать ему в чате и кто может добавлять его в группы.
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/profile-view.jpg" alt="Страница профиля в режиме просмотра" />
+  <img src="/img/tr/profile-view.jpg" alt="Страница профиля в режиме просмотра" />
   <figcaption>Страница профиля в режиме просмотра: аватар, статус, личные и корпоративные данные</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ title: "Профиль пользователя"
 </ol>
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/profile-edit.jpg" alt="Профиль в режиме редактирования" />
+  <img src="/img/tr/profile-edit.jpg" alt="Профиль в режиме редактирования" />
   <figcaption>Профиль в режиме редактирования: поля ввода, даты и выпадающие списки с видимостью раздела</figcaption>
 </figure>
 

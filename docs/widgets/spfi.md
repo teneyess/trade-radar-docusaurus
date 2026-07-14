@@ -19,7 +19,7 @@ title: "Отчёт о ценах СПФИ"
 Показывает текущие лучшие котировки по инструментам СПФИ. Таблица содержит столбцы: «Срок», «Инструмент», «Страйк», «Бид», «Аск», «Курс первой ноги», «Начальная дата», «Дата окончания» и «Время обновления». Среди инструментов — процентные опционы и свопы (CAP KEYRATE, FLOOR KEYRATE, IRS KEYRATE), валютные и кросс-валютные свопы (FXSWAP CNYRUB, XCCY RUONIA CNYRUB), OIS (OIS RUSFARCNY) и форварды (FX NDF USDRUB).
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/spfi-best-prices.jpg" alt="Виджет «Отчёт о ценах СПФИ»: вкладка «Лучшие цены»" />
+  <img src="/img/tr/spfi-best-prices.jpg" alt="Виджет «Отчёт о ценах СПФИ»: вкладка «Лучшие цены»" />
   <figcaption>Виджет «Отчёт о ценах СПФИ»: вкладка «Лучшие цены»</figcaption>
 </figure>
 
@@ -30,7 +30,7 @@ title: "Отчёт о ценах СПФИ"
 Показывает итоги торгов по инструментам СПФИ за выбранный период; над таблицей задаётся диапазон дат. Состав столбцов: «Срок», «Инструмент», «Страйк», «Цена», «Курс первой ноги» и «Дата».
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/spfi-trading-results.jpg" alt="Вкладка «Итоги торгов»" />
+  <img src="/img/tr/spfi-trading-results.jpg" alt="Вкладка «Итоги торгов»" />
   <figcaption>Вкладка «Итоги торгов»</figcaption>
 </figure>
 

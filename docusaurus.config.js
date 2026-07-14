@@ -11,11 +11,11 @@ const config = {
     v4: true,
   },
 
-  url: 'https://teneyess.github.io',
-  baseUrl: '/trade-radar-docusaurus/',
+  url: 'https://wiki-trade-radar.github.io',
+  baseUrl: '/',
 
-  organizationName: 'teneyess',
-  projectName: 'trade-radar-docusaurus',
+  organizationName: 'wiki-trade-radar',
+  projectName: 'wiki-trade-radar.github.io',
   deploymentBranch: 'gh-pages',
   trailingSlash: false,
 

@@ -23,7 +23,7 @@ title: "Стакан"
 Заявки на продажу (аск) расположены в верхней части и выделены красным, заявки на покупку (бид) — в нижней части и выделены зелёным. Для каждого ценового уровня показаны цена и объём, а горизонтальная полоса визуализирует относительный объём заявок на этом уровне.
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/orderbook-book.jpg" alt="Стакан с заявками на покупку и продажу" />
+  <img src="/img/tr/orderbook-book.jpg" alt="Стакан с заявками на покупку и продажу" />
   <figcaption>Стакан с заявками на покупку и продажу</figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ title: "Стакан"
 </div>
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/orderbook-menu.jpg" alt="Меню стакана и подменю «Тип отображения»" />
+  <img src="/img/tr/orderbook-menu.jpg" alt="Меню стакана и подменю «Тип отображения»" />
   <figcaption>Меню стакана и подменю «Тип отображения»</figcaption>
 </figure>
 

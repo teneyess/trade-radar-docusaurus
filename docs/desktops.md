@@ -30,7 +30,7 @@ title: "Рабочие столы"
 </div>
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/desktop-create-screen.jpg" alt="Экран создания нового рабочего стола" />
+  <img src="/img/tr/desktop-create-screen.jpg" alt="Экран создания нового рабочего стола" />
   <figcaption>Экран создания нового рабочего стола: своя настройка или готовые шаблоны</figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ title: "Рабочие столы"
 Если подходящего варианта нет среди показанных на экране шаблонов, нажмите **«Открыть библиотеку»**. Откроется модальное окно «Библиотека рабочих столов» с фильтрами по разделам (валютный рынок, денежный рынок, товарный рынок, обзор финансового рынка, рынок акций, рынок облигаций и другие) и полным списком шаблонов, сгруппированных по разделу.
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/desktop-library.jpg" alt="Библиотека шаблонов рабочих столов" />
+  <img src="/img/tr/desktop-library.jpg" alt="Библиотека шаблонов рабочих столов" />
   <figcaption>Библиотека рабочих столов: фильтры по разделам и список шаблонов</figcaption>
 </figure>
 
@@ -57,7 +57,7 @@ title: "Рабочие столы"
 </ol>
 
 <figure class="tr-figure">
-  <img src="/trade-radar-docusaurus/img/tr/desktop-empty-catalog.jpg" alt="Пустой рабочий стол и каталог виджетов" />
+  <img src="/img/tr/desktop-empty-catalog.jpg" alt="Пустой рабочий стол и каталог виджетов" />
   <figcaption>Пустой рабочий стол и каталог виджетов, сгруппированный по категориям</figcaption>
 </figure>
 
